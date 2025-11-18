@@ -13,3 +13,9 @@
 [submodule "lib/broadcaster"]
 	path = lib/broadcaster
 	url = https://github.com/openintentsframework/broadcaster
+[submodule "lib/nexus"]
+	path = lib/nexus
+	url = https://github.com/bcnmy/nexus
+[submodule "lib/solady"]
+	path = lib/solady
+	url = https://github.com/vectorized/solady.git
