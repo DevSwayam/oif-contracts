@@ -7,3 +7,5 @@ openzeppelin/=lib/openzeppelin-contracts/contracts/
 @eth-optimism/=lib/@eth-optimism/
 broadcaster/=lib/broadcaster/src/contracts/
 broadcaster-test/=lib/broadcaster/test/
+nexus/=lib/nexus/contracts/
+solady/=lib/solady/src/

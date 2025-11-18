@@ -8,6 +8,12 @@
   "lib/forge-std": {
     "rev": "77041d2ce690e692d6e03cc812b57d1ddaa4d505"
   },
+  "lib/nexus": {
+    "tag": {
+      "name": "v1.2.0",
+      "rev": "8db1a6e41780dd0cc85298b0cbe6ab493adc6bb5"
+    }
+  },
   "lib/openzeppelin-contracts": {
     "branch": {
       "name": "master",
